@@ -65,8 +65,8 @@ def validate_email(email, mode="mx"):
 # ----------------------------
 st.set_page_config(page_title="Email Validator", page_icon="📧", layout="wide")
 
-st.title("📧 Email Validator Tool")
-st.write("Validate single or bulk email addresses (supports 10K–20K rows).")
+st.title(Email Validation Tool For Atlantic Coast Automotives")
+st.write("Validate single or bulk email addresses (supports 10K rows).")
 
 # Sidebar
 mode = st.sidebar.radio("Choose Validation Type:", ["Single Email", "Bulk CSV Upload"])
