@@ -65,7 +65,7 @@ def validate_email(email, mode="mx"):
 # ----------------------------
 st.set_page_config(page_title="Email Validator", page_icon="📧", layout="wide")
 
-st.title(Email Validation Tool For Atlantic Coast Automotives")
+st.title("Email Validation Tool For Atlantic Coast Automotives")
 st.write("Validate single or bulk email addresses (supports 10K rows).")
 
 # Sidebar
